@@ -1,0 +1,10 @@
+
+.git/
+.gitignore
+**/venv/
+**/.venv/
+**/node_modules/
+**/__pycache__/
+**/*.py[cod]
+**/.env
+**/stock_analyzer.db

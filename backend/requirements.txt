@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+pymysql
+python-dotenv
+yfinance
+pandas
+numpy
+scikit-learn
+tensorflow-cpu
+joblib
+sendgrid
+pydantic[email]
+pytest
+httpx
